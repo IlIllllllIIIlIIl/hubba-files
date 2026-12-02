@@ -20293,6 +20293,7 @@
         <part id="3829" type="lc" colorable="1" index="0" colorindex="1"/>
         <part id="3829" type="rc" colorable="1" index="0" colorindex="1"/>
         <part id="3830" type="cc" colorable="1" index="1" colorindex="2"/>
+        <part id="3830" type="lc" colorable="1" index="1" colorindex="2"/>
         <part id="3830" type="rc" colorable="1" index="1" colorindex="2"/>
         <hiddenlayers>
           <layer parttype="rs"/>
