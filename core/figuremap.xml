@@ -16032,6 +16032,10 @@
     <part id="7815" type="rs"/>
     <part id="7816" type="ch"/>
     <part id="7817" type="ch"/>
+    <part id="7816" type="ls"/>
+    <part id="7816" type="rs"/>
+    <part id="7817" type="ls"/>
+    <part id="7817" type="rs"/>
   </lib>
   <lib id="shirt_M_designerfrock" revision="76265">
     <part id="7818" type="ch"/>
@@ -16039,6 +16043,10 @@
     <part id="7818" type="rs"/>
     <part id="7819" type="ch"/>
     <part id="7820" type="ch"/>
+    <part id="7819" type="ls"/>
+    <part id="7819" type="rs"/>
+    <part id="7820" type="ls"/>
+    <part id="7820" type="rs"/>
   </lib>
   <lib id="misc_U_patternumbrella" revision="76277">
     <part id="7832" type="mc"/>
@@ -16048,12 +16056,22 @@
     <part id="7832" type="mcu"/>
     <part id="7833" type="mc"/>
     <part id="7834" type="mc"/>
+    <part id="7833" type="mcl"/>
+    <part id="7833" type="mcr"/>
+    <part id="7833" type="mco"/>
+    <part id="7833" type="mcu"/>
+    <part id="7834" type="mcl"/>
+    <part id="7834" type="mcr"/>
+    <part id="7834" type="mco"/>
+    <part id="7834" type="mcu"/>
   </lib>
   <lib id="jacket_M_knittednordichoodie" revision="76279">
     <part id="7835" type="cc"/>
     <part id="7835" type="lc"/>
     <part id="7835" type="rc"/>
     <part id="7836" type="cc"/>
+    <part id="7836" type="lc"/>
+    <part id="7836" type="rc"/>
   </lib>
   <lib id="pet_U_boxkitty" revision="76276">
     <part id="7808" type="pt"/>
@@ -16069,6 +16087,8 @@
     <part id="7837" type="lc"/>
     <part id="7837" type="rc"/>
     <part id="7838" type="cc"/>
+    <part id="7838" type="lc"/>
+    <part id="7838" type="rc"/>
   </lib>
   <lib id="hat_U_boxhead" revision="76276">
     <part id="7811" type="ha"/>
@@ -16078,6 +16098,8 @@
     <part id="7842" type="hrb"/>
     <part id="7843" type="hr"/>
     <part id="7844" type="hr"/>
+    <part id="7843" type="hrb"/>
+    <part id="7844" type="hrb"/>
   </lib>
   <lib id="hat_U_knitearflapcap" revision="76282">
     <part id="7839" type="ha"/>
@@ -16087,7 +16109,7 @@
   <lib id="acc_eye_U_nftgeometricglasses" revision="76290">
     <part id="7845" type="ea"/>
   </lib>
-  <lib id="hat_U_nftsaunahat" revision="76290">
+  <lib id="hat_U_saunahat" revision="76330">
     <part id="7846" type="ha"/>
   </lib>
   <lib id="hh_human_acc_waist" revision="50491">
@@ -16130,7 +16152,7 @@
     <part id="10" type="ey"/>
     <part id="11" type="ey"/>
   </lib>
-  <lib id="hh_human_item" revision="76072">
+  <lib id="hh_human_item" revision="76341">
     <part id="0" type="li"/>
     <part id="1" type="ri"/>
     <part id="2" type="ri"/>
@@ -16419,6 +16441,7 @@
     <part id="313" type="ri"/>
     <part id="314" type="ri"/>
     <part id="315" type="ri"/>
+    <part id="316" type="ri"/>
     <part id="317" type="ri"/>
     <part id="667" type="ri"/>
   </lib>
